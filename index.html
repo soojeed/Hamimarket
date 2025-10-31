@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hami MiniMarket | Product Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>🛒 Hami MiniMarket</h1>
+    <div class="cart">
+      <span>🛍️ Cart: </span><span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="search-filter">
+      <input type="text" id="searchInput" placeholder="Search product..." />
+      <div class="buttons">
+        <button class="filter-btn" data-category="all">All</button>
+        <button class="filter-btn" data-category="Fruits">Fruits</button>
+        <button class="filter-btn" data-category="Vegetables">Vegetables</button>
+      </div>
+    </div>
+
+    <div id="product-list" class="product-list"></div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Hami MiniMarket | Developed by Caydarus Mohamed Yousuf</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
